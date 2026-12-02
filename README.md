@@ -14,8 +14,8 @@ typographies légères et cartes très arrondies.
 
 ## Style Fairphone
 
-- Palette : vert Fairphone (`#1B4332` → `#95D5B2`) sur fond sable `#F4F6F1`
-- Material 3, thème clair uniquement, coins à 20–28 dp
+- Thème sombre « nuit » façon Fairphone : fond `#0D1310`, cartes `#18211B`, accent vert vif `#7CE3A5`
+- Material 3, coins à 20–28 dp
 - Typographie : grands chiffres fins pour la température
 
 ## Compilation

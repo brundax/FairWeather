@@ -6,20 +6,19 @@
 <title>FairWeather — aperçu web</title>
 <style>
   :root {
-    --green-900: #1B4332;
-    --green-700: #2D6A4F;
-    --green-500: #40916C;
-    --green-300: #95D5B2;
-    --green-100: #D8F3DC;
-    --sand: #F4F6F1;
-    --card: #FFFFFF;
-    --ink: #1F2A24;
-    --ink-soft: #5C6B62;
+    --night: #0D1310;
+    --card: #18211B;
+    --hero: #1C3A2A;
+    --accent: #7CE3A5;
+    --accent-soft: #95D5B2;
+    --outline: #2E4A3A;
+    --ink: #ECF4EE;
+    --ink-soft: #9DB3A6;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: "Segoe UI", Roboto, system-ui, sans-serif;
-    background: var(--sand);
+    background: var(--night);
     color: var(--ink);
     min-height: 100vh;
   }
@@ -40,12 +39,12 @@
     width: 100%;
     padding: 14px 16px;
     font-size: 15px;
-    border: 1.5px solid var(--green-300);
+    border: 1.5px solid var(--outline);
     border-radius: 16px;
     background: var(--card);
     outline: none;
   }
-  input:focus { border-color: var(--green-700); }
+  input:focus { border-color: var(--accent); }
   .suggestions {
     background: var(--card);
     border-radius: 16px;
@@ -62,9 +61,9 @@
     font-size: 14px;
     cursor: pointer;
   }
-  .suggestions button:hover { background: var(--green-100); }
+  .suggestions button:hover { background: var(--hero); }
   .hero {
-    background: var(--green-100);
+    background: var(--hero);
     border-radius: 28px;
     padding: 28px 24px;
     text-align: center;
@@ -95,7 +94,7 @@
   }
   .hour .h { font-size: 12px; color: var(--ink-soft); font-weight: 500; }
   .hour .t { font-weight: 500; }
-  .hour .p { font-size: 12px; color: var(--green-500); }
+  .hour .p { font-size: 12px; color: var(--accent-soft); }
   .daily { background: var(--card); border-radius: 24px; padding: 8px 0; }
   .day {
     display: flex;
@@ -103,15 +102,15 @@
     padding: 10px 20px;
   }
   .day .d { flex: 1; font-size: 14px; }
-  .day .p { font-size: 12px; color: var(--green-500); margin: 0 8px; }
+  .day .p { font-size: 12px; color: var(--accent-soft); margin: 0 8px; }
   .day .min { color: var(--ink-soft); margin-right: 8px; }
   .day .max { font-weight: 500; font-size: 15px; }
   .center { text-align: center; padding: 40px 0; color: var(--ink-soft); }
   .error { color: #B3261E; text-align: center; }
   button.retry {
     display: block; margin: 8px auto 0; padding: 10px 20px;
-    border: none; border-radius: 999px; background: var(--green-700);
-    color: #fff; font-size: 14px; cursor: pointer;
+    border: none; border-radius: 999px; background: var(--accent);
+    color: var(--night); font-size: 14px; cursor: pointer;
   }
   canvas { display: block; }
 </style>
@@ -151,7 +150,7 @@ function drawIcon(canvas, kind, isDay) {
   const ctx = canvas.getContext("2d");
   ctx.scale(dpr, dpr);
   const w = size, h = size, c = { x: w / 2, y: h / 2 };
-  const color = getComputedStyle(document.documentElement).getPropertyValue("--green-700").trim() || "#2D6A4F";
+  const color = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#7CE3A5";
   ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineCap = "round";
 
   function sun(cx, cy, r, rayEnd, rw) {

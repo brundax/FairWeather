@@ -10,25 +10,25 @@ val FairTypography = Typography(
         fontWeight = FontWeight.Light,
         fontSize = 88.sp,
         lineHeight = 92.sp,
-        color = FairInk
+        color = FairPaper
     ),
     headlineMedium = TextStyle(
         fontWeight = FontWeight.Medium,
         fontSize = 22.sp,
-        color = FairInk
+        color = FairPaper
     ),
     titleMedium = TextStyle(
         fontWeight = FontWeight.Medium,
         fontSize = 16.sp,
-        color = FairInk
+        color = FairPaper
     ),
     bodyMedium = TextStyle(
         fontSize = 14.sp,
-        color = FairInk
+        color = FairPaper
     ),
     labelSmall = TextStyle(
         fontSize = 12.sp,
         fontWeight = FontWeight.Medium,
-        color = FairInkSoft
+        color = FairMist
     )
 )

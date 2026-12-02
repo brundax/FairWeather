@@ -2,12 +2,11 @@ package com.example.fairweather.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val FairGreen900 = Color(0xFF1B4332)
-val FairGreen700 = Color(0xFF2D6A4F)
-val FairGreen500 = Color(0xFF40916C)
-val FairGreen300 = Color(0xFF95D5B2)
-val FairGreen100 = Color(0xFFD8F3DC)
-val FairSand = Color(0xFFF4F6F1)
-val FairCard = Color(0xFFFFFFFF)
-val FairInk = Color(0xFF1F2A24)
-val FairInkSoft = Color(0xFF5C6B62)
+val FairNight = Color(0xFF0D1310)
+val FairNightCard = Color(0xFF18211B)
+val FairNightHero = Color(0xFF1C3A2A)
+val FairAccent = Color(0xFF7CE3A5)
+val FairAccentSoft = Color(0xFF95D5B2)
+val FairOutline = Color(0xFF2E4A3A)
+val FairPaper = Color(0xFFECF4EE)
+val FairMist = Color(0xFF9DB3A6)
